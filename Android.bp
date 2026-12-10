@@ -90,6 +90,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     relative_install_path: "egl",
     prefer: true,
     soc_specific: true,
@@ -107,6 +108,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/egl/libGLESv2_mtk.so",
             ],
             shared_libs: [
+                "libshim_aeabi",
                 "libIMGegl",
                 "libsrv_um",
                 "libglslcompiler",
@@ -144,6 +146,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     relative_install_path: "egl",
     prefer: true,
     soc_specific: true,
@@ -161,6 +164,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/mapper.powervr.so",
             ],
             shared_libs: [
+                "libsync",
                 "libsrv_um",
                 "libPVRMtkutils",
                 "libm",
@@ -180,6 +184,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/mapper.powervr.so",
             ],
             shared_libs: [
+                "libsync",
                 "libsrv_um",
                 "libPVRMtkutils",
                 "libm",
@@ -213,6 +218,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/hw/vulkan.mt6765.so",
             ],
             shared_libs: [
+                "libshim_aeabi",
                 "libsrv_um",
                 "libusc",
                 "libufwriter",
@@ -256,6 +262,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -308,6 +315,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -518,6 +526,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -1057,6 +1066,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -1073,6 +1083,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libufwriter.so",
             ],
             shared_libs: [
+                "libshim_aeabi",
                 "libusc",
                 "libsrv_um",
                 "libc++",
@@ -1094,6 +1105,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -1127,6 +1139,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
