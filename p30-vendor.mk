@@ -30,6 +30,7 @@ PRODUCT_PACKAGES += \
     libgralloc_extra \
     libgralloc_metadata \
     libmml \
+    libmpvr \
     libpq_sec \
     libpqhdrmetaparser \
     libpqsharememory \
