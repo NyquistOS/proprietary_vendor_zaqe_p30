@@ -47,18 +47,3 @@ PRODUCT_PACKAGES += \
     libion_ulit \
     libladder \
     android.hardware.graphics.allocator-V2-service-mediatek
-
-ifneq ($(TARGET_KERNEL_VARIANT),ack)
-
-PRODUCT_PACKAGES += \
-    hwcomposer.mt6765 \
-    libcomposer_ext \
-    libpqparamparser \
-    libpqxmlparser \
-    libsilkybrightnesscore \
-    vendor.mediatek.hardware.composer_ext-V1-ndk \
-    vendor.mediatek.hardware.composer_ext@1.0 \
-    vendor.mediatek.hardware.pq_aidl-V4-ndk \
-    android.hardware.graphics.composer@3.3-service
-
-endif
